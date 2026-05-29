@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competition Desk - Percentage Questions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🏫 Competition Desk</h1>
+                <p>SSC | Railway | Bank | UPSC - Percentage को Master करो!</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <div class="filter-group">
+                    <label for="exam-select">📚 परीक्षा चुनें:</label>
+                    <select id="exam-select">
+                        <option value="all">सभी परीक्षाएं</option>
+                        <option value="ssc">SSC</option>
+                        <option value="railway">Railway</option>
+                        <option value="bank">Bank</option>
+                        <option value="upsc">UPSC</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="difficulty-select">📊 कठिनाई स्तर:</label>
+                    <select id="difficulty-select">
+                        <option value="all">सभी</option>
+                        <option value="easy">आसान (Easy)</option>
+                        <option value="medium">मध्यम (Medium)</option>
+                        <option value="hard">कठिन (Hard)</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="type-select">🏷️ प्रश्न का प्रकार:</label>
+                    <select id="type-select">
+                        <option value="all">सभी प्रकार</option>
+                        <option value="basic-percentage">Basic Percentage</option>
+                        <option value="increase-decrease">Increase/Decrease</option>
+                        <option value="profit-loss">Profit/Loss</option>
+                        <option value="discount">Discount</option>
+                        <option value="mixture-alligation">Mixture & Alligation</option>
+                        <option value="successive-percentage">Successive Percentage</option>
+                    </select>
+                </div>
+
+                <button class="reset-btn" onclick="resetFilters()">🔄 Reset</button>
+            </section>
+
+            <!-- Questions Display Section -->
+            <section class="questions-section">
+                <div class="stats">
+                    <div class="stat-box">
+                        <span class="stat-label">कुल प्रश्न:</span>
+                        <span class="stat-value" id="total-questions">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">प्रदर्शित:</span>
+                        <span class="stat-value" id="displayed-questions">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">सही जवाब:</span>
+                        <span class="stat-value correct" id="correct-answers">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">गलत जवाब:</span>
+                        <span class="stat-value incorrect" id="incorrect-answers">0</span>
+                    </div>
+                </div>
+
+                <div id="questions-container" class="questions-container"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Competition Desk | Prepared by Mohan | For Better Results!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

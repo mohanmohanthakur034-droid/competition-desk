@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "exam": "SSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "50 का 20% कितना है?",
+    "options": ["8", "10", "12", "15"],
+    "correctAnswer": 1,
+    "solution": "50 का 20% = (50 × 20) / 100 = 1000 / 100 = 10"
+  },
+  {
+    "id": 2,
+    "exam": "SSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "100 का 50% कितना है?",
+    "options": ["25", "50", "75", "100"],
+    "correctAnswer": 1,
+    "solution": "100 का 50% = (100 × 50) / 100 = 50"
+  },
+  {
+    "id": 3,
+    "exam": "Railway",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "200 का 25% कितना है?",
+    "options": ["25", "50", "75", "100"],
+    "correctAnswer": 1,
+    "solution": "200 का 25% = (200 × 25) / 100 = 5000 / 100 = 50"
+  },
+  {
+    "id": 4,
+    "exam": "Bank",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "150 का 10% कितना है?",
+    "options": ["10", "15", "20", "25"],
+    "correctAnswer": 1,
+    "solution": "150 का 10% = (150 × 10) / 100 = 1500 / 100 = 15"
+  },
+  {
+    "id": 5,
+    "exam": "UPSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "75 का 40% कितना है?",
+    "options": ["25", "30", "35", "40"],
+    "correctAnswer": 1,
+    "solution": "75 का 40% = (75 × 40) / 100 = 3000 / 100 = 30"
+  },
+  {
+    "id": 6,
+    "exam": "SSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "120 का 30% कितना है?",
+    "options": ["30", "35", "36", "40"],
+    "correctAnswer": 2,
+    "solution": "120 का 30% = (120 × 30) / 100 = 3600 / 100 = 36"
+  },
+  {
+    "id": 7,
+    "exam": "Railway",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "250 का 20% कितना है?",
+    "options": ["40", "50", "60", "70"],
+    "correctAnswer": 1,
+    "solution": "250 का 20% = (250 × 20) / 100 = 5000 / 100 = 50"
+  },
+  {
+    "id": 8,
+    "exam": "Bank",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "80 का 15% कितना है?",
+    "options": ["10", "12", "14", "16"],
+    "correctAnswer": 1,
+    "solution": "80 का 15% = (80 × 15) / 100 = 1200 / 100 = 12"
+  },
+  {
+    "id": 9,
+    "exam": "SSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "60 का 25% कितना है?",
+    "options": ["10", "15", "20", "25"],
+    "correctAnswer": 1,
+    "solution": "60 का 25% = (60 × 25) / 100 = 1500 / 100 = 15"
+  },
+  {
+    "id": 10,
+    "exam": "UPSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "90 का 20% कितना है?",
+    "options": ["16", "18", "20", "22"],
+    "correctAnswer": 1,
+    "solution": "90 का 20% = (90 × 20) / 100 = 1800 / 100 = 18"
+  },
+  {
+    "id": 11,
+    "exam": "SSC",
+    "type": "Increase-Decrease",
+    "difficulty": "Medium",
+    "question": "यदि 100 में 25% की वृद्धि हो तो नया मान क्या होगा?",
+    "options": ["100", "120", "125", "130"],
+    "correctAnswer": 2,
+    "solution": "नया मान = 100 + (100 का 25%) = 100 + 25 = 125"
+  },
+  {
+    "id": 12,
+    "exam": "Railway",
+    "type": "Increase-Decrease",
+    "difficulty": "Medium",
+    "question": "यदि 200 में 15% की कमी हो तो नया मान क्या होगा?",
+    "options": ["160", "170", "180", "190"],
+    "correctAnswer": 2,
+    "solution": "नया मान = 200 - (200 का 15%) = 200 - 30 = 170"
+  },
+  {
+    "id": 13,
+    "exam": "Bank",
+    "type": "Increase-Decrease",
+    "difficulty": "Medium",
+    "question": "यदि 500 में 20% की वृद्धि हो तो नया मान क्या होगा?",
+    "options": ["550", "600", "650", "700"],
+    "correctAnswer": 1,
+    "solution": "नया मान = 500 + (500 का 20%) = 500 + 100 = 600"
+  },
+  {
+    "id": 14,
+    "exam": "SSC",
+    "type": "Increase-Decrease",
+    "difficulty": "Medium",
+    "question": "यदि 80 में 30% की कमी हो तो नया मान क्या होगा?",
+    "options": ["50", "56", "60", "65"],
+    "correctAnswer": 1,
+    "solution": "नया मान = 80 - (80 का 30%) = 80 - 24 = 56"
+  },
+  {
+    "id": 15,
+    "exam": "UPSC",
+    "type": "Increase-Decrease",
+    "difficulty": "Medium",
+    "question": "यदि 1000 में 10% की वृद्धि हो तो नया मान क्या होगा?",
+    "options": ["1050", "1100", "1150", "1200"],
+    "correctAnswer": 1,
+    "solution": "नया मान = 1000 + (1000 का 10%) = 1000 + 100 = 1100"
+  },
+  {
+    "id": 16,
+    "exam": "SSC",
+    "type": "Profit-Loss",
+    "difficulty": "Medium",
+    "question": "एक व्यक्ति ने 100 रुपये में एक वस्तु खरीदी और 120 रुपये में बेची। लाभ प्रतिशत क्या है?",
+    "options": ["15%", "20%", "25%", "30%"],
+    "correctAnswer": 1,
+    "solution": "लाभ = 120 - 100 = 20 रुपये। लाभ% = (20/100) × 100 = 20%"
+  },
+  {
+    "id": 17,
+    "exam": "Railway",
+    "type": "Profit-Loss",
+    "difficulty": "Medium",
+    "question": "एक व्यक्ति ने 50 रुपये में एक वस्तु खरीदी और 40 रुपये में बेची। हानि प्रतिशत क्या है?",
+    "options": ["10%", "15%", "20%", "25%"],
+    "correctAnswer": 2,
+    "solution": "हानि = 50 - 40 = 10 रुपये। हानि% = (10/50) × 100 = 20%"
+  },
+  {
+    "id": 18,
+    "exam": "Bank",
+    "type": "Profit-Loss",
+    "difficulty": "Medium",
+    "question": "एक व्यक्ति ने 200 रुपये में एक वस्तु खरीदी और 30% लाभ पर बेची। बिक्रय मूल्य क्या है?",
+    "options": ["230", "250", "260", "280"],
+    "correctAnswer": 2,
+    "solution": "बिक्रय मूल्य = 200 + (200 का 30%) = 200 + 60 = 260 रुपये"
+  },
+  {
+    "id": 19,
+    "exam": "SSC",
+    "type": "Discount",
+    "difficulty": "Medium",
+    "question": "एक वस्तु का अंकित मूल्य 500 रुपये है और 10% की छूट दी जाती है। विक्रय मूल्य क्या है?",
+    "options": ["400", "425", "450", "475"],
+    "correctAnswer": 2,
+    "solution": "विक्रय मूल्य = 500 - (500 का 10%) = 500 - 50 = 450 रुपये"
+  },
+  {
+    "id": 20,
+    "exam": "Railway",
+    "type": "Discount",
+    "difficulty": "Medium",
+    "question": "एक वस्तु का अंकित मूल्य 1000 रुपये है और 20% की छूट दी जाती है। विक्रय मूल्य क्या है?",
+    "options": ["700", "750", "800", "850"],
+    "correctAnswer": 2,
+    "solution": "विक्रय मूल्य = 1000 - (1000 का 20%) = 1000 - 200 = 800 रुपये"
+  },
+  {
+    "id": 21,
+    "exam": "Bank",
+    "type": "Successive-Percentage",
+    "difficulty": "Hard",
+    "question": "यदि कोई संख्या पहले 20% बढ़ाई जाती है, फिर 10% घटाई जाती है, तो कुल परिवर्तन प्रतिशत क्या होगा?",
+    "options": ["6%", "8%", "10%", "12%"],
+    "correctAnswer": 1,
+    "solution": "माना संख्या 100 है। 20% बढ़ने के बाद = 120। अब 120 का 10% = 12। 120 - 12 = 108। कुल बदलाव = 108 - 100 = 8 या 8%"
+  },
+  {
+    "id": 22,
+    "exam": "SSC",
+    "type": "Successive-Percentage",
+    "difficulty": "Hard",
+    "question": "यदि किसी मूल्य में पहले 50% की वृद्धि हो और फिर 50% की कमी हो, तो नेट परिवर्तन क्या होगा?",
+    "options": ["0%", "-25%", "25%", "50%"],
+    "correctAnswer": 1,
+    "solution": "माना मूल्य 100 है। 50% बढ़ने के बाद = 150। 150 का 50% = 75। 150 - 75 = 75। नेट परिवर्तन = 75 - 100 = -25 या -25%"
+  },
+  {
+    "id": 23,
+    "exam": "Railway",
+    "type": "Mixture-Alligation",
+    "difficulty": "Hard",
+    "question": "दो द्रव्य मिलाए जाते हैं - एक 30% शुद्ध और दूसरा 20% शुद्ध। यदि बराबर मात्रा में मिलाए जाएं, तो परिणामी मिश्रण की शुद्धता कितनी होगी?",
+    "options": ["20%", "22.5%", "25%", "27.5%"],
+    "correctAnswer": 2,
+    "solution": "दोनों को समान मात्रा में मिलाने पर = (30 + 20) / 2 = 50 / 2 = 25%"
+  },
+  {
+    "id": 24,
+    "exam": "Bank",
+    "type": "Mixture-Alligation",
+    "difficulty": "Hard",
+    "question": "एक मिश्रण में 60% चीनी है। अगर हम इसमें 40% चीनी वाला अन्य मिश्रण बराबर मात्रा में मिलाएं, तो नया मिश्रण कितने प्रतिशत चीनी का होगा?",
+    "options": ["45%", "48%", "50%", "52%"],
+    "correctAnswer": 2,
+    "solution": "दोनों को समान मात्रा में मिलाने पर = (60 + 40) / 2 = 100 / 2 = 50%"
+  },
+  {
+    "id": 25,
+    "exam": "SSC",
+    "type": "Mixture-Alligation",
+    "difficulty": "Hard",
+    "question": "एक शहर की आबादी में 55% महिलाएं हैं। यदि कुल आबादी 100,000 है, तो कितने पुरुष हैं?",
+    "options": ["44000", "45000", "46000", "47000"],
+    "correctAnswer": 1,
+    "solution": "पुरुषों का प्रतिशत = 100 - 55 = 45%। पुरुषों की संख्या = 100000 का 45% = 45000"
+  },
+  {
+    "id": 26,
+    "exam": "UPSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "340 का 15% कितना है?",
+    "options": ["40", "45", "51", "55"],
+    "correctAnswer": 2,
+    "solution": "340 का 15% = (340 × 15) / 100 = 5100 / 100 = 51"
+  },
+  {
+    "id": 27,
+    "exam": "SSC",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "480 का 12.5% कितना है?",
+    "options": ["50", "55", "60", "65"],
+    "correctAnswer": 2,
+    "solution": "480 का 12.5% = (480 × 12.5) / 100 = 6000 / 100 = 60"
+  },
+  {
+    "id": 28,
+    "exam": "Railway",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "720 का 33⅓% कितना है?",
+    "options": ["200", "220", "240", "260"],
+    "correctAnswer": 2,
+    "solution": "720 का 33⅓% = (720 × 33.33) / 100 = 240"
+  },
+  {
+    "id": 29,
+    "exam": "Bank",
+    "type": "Basic-Percentage",
+    "difficulty": "Easy",
+    "question": "900 का 11.11% कितना है?",
+    "options": ["90", "99", "110", "120"],
+    "correctAnswer": 1,
+    "solution": "900 का 11.11% = (900 × 11.11) / 100 ≈ 99"
+  },
+  {
+    "id": 30,
+    "exam": "UPSC",
+    "type": "Profit-Loss",
+    "difficulty": "Medium",
+    "question": "एक दुकानदार ने 300 रुपये में एक वस्तु खरीदी और 20% हानि पर बेची। बिक्रय मूल्य क्या है?",
+    "options": ["200", "220", "240", "260"],
+    "correctAnswer": 2,
+    "solution": "बिक्रय मूल्य = 300 - (300 का 20%) = 300 - 60 = 240 रुपये"
+  },
+  {
+    "id": 31,
+    "exam": "SSC",
+    "type": "Increase-Decrease",
+    "difficulty": "Medium",
+    "question": "यदि किसी संख्या में पहले 40% की वृद्धि होती है और फिर 25% की कमी होती है, तो नेट प्रतिशत परिवर्तन क्या है?",
+    "options": ["5%", "8%", "12%", "15%"],
+    "correctAnswer": 0,
+    "solution": "माना संख्या 100 है। 40% बढ़ने पर = 140। 140 का 25% = 35। 140 - 35 = 105। नेट परिवर्तन = 105 - 100 = 5%"
+  },
+  {
+    "id": 32,
+    "exam": "Railway",
+    "type": "Profit-Loss",
+    "difficulty": "Medium",
+    "question": "यदि क्रय मूल्य 80 रुपये है और बिक्रय मूल्य 100 रुपये है, तो लाभ प्रतिशत क्या है?",
+    "options": ["20%", "25%", "30%", "35%"],
+    "correctAnswer": 1,
+    "solution": "लाभ = 100 - 80 = 20 रुपये। लाभ% = (20/80) × 100 = 25%"
+  },
+  {
+    "id": 33,
+    "exam": "Bank",
+    "type": "Discount",
+    "difficulty": "Medium",
+    "question": "एक वस्तु का अंकित मूल्य 2000 रुपये है और 15% की छूट दी जाती है। विक्रय मूल्य क्या है?",
+    "options": ["1600", "1700", "1800", "1900"],
+    "correctAnswer": 2,
+    "solution": "विक्रय मूल्य = 2000 - (2000 का 15%) = 2000 - 300 = 1700 रुपये"
+  },
+  {
+    "id": 34,
+    "exam": "SSC",
+    "type": "Successive-Percentage",
+    "difficulty": "Hard",
+    "question": "यदि किसी संख्या में पहले 35% की वृद्धि होती है और फिर 14% की कमी होती है, तो नेट प्रतिशत परिवर्तन क्या है?",
+    "options": ["15.9%", "16%", "16.1%", "17%"],
+    "correctAnswer": 2,
+    "solution": "माना संख्या 100 है। 35% बढ़ने पर = 135। 135 का 14% = 18.9। 135 - 18.9 = 116.1। नेट परिवर्तन = 116.1 - 100 = 16.1%"
+  },
+  {
+    "id": 35,
+    "exam": "UPSC",
+    "type": "Profit-Loss",
+    "difficulty": "Medium",
+    "question": "यदि किसी वस्तु का बिक्रय मूल्य 600 रुपये है और 10% हानि है, तो क्रय मूल्य क्या है?",
+    "options": ["650", "666.67", "670", "680"],
+    "correctAnswer": 1,
+    "solution": "क्रय मूल्य = (बिक्रय मूल्य × 100) / (100 - हानि%) = (600 × 100) / 90 = 666.67 रुपये"
+  },
+  {
+    "id": 36,
+    "exam": "Railway",
+    "type": "Increase-Decrease",
+    "difficulty": "Medium",
+    "question": "एक कीमत में पहले 18% की वृद्धि होती है और फिर 18% की कमी होती है। नेट परिवर्तन क्या है?",
+    "options": ["-3.24%", "-2%", "0%", "2%"],
+    "correctAnswer": 0,
+    "solution": "माना कीमत 100 है। 18% बढ़ने पर = 118। 118 का 18% = 21.24। 118 - 21.24 = 96.76। नेट परिवर्तन = 96.76 - 100 = -3.24%"
+  },
+  {
+    "id": 37,
+    "exam": "Bank",
+    "type": "Mixture-Alligation",
+    "difficulty": "Hard",
+    "question": "एक मिश्रण में 75% धातु A और 25% धातु B है। यदि मिश्रण की कुल मात्रा 200 kg है, तो धातु A की मात्रा क्या है?",
+    "options": ["130 kg", "140 kg", "150 kg", "160 kg"],
+    "correctAnswer": 2,
+    "solution": "धातु A की मात्रा = 200 का 75% = (200 × 75) / 100 = 150 kg"
+  },
+  {
+    "id": 38,
+    "exam": "SSC",
+    "type": "Discount",
+    "difficulty": "Medium",
+    "question": "एक वस्तु का अंकित मूल्य 800 रुपये है और 25% की छूट दी जाती है। विक्रय मूल्य क्या है?",
+    "options": ["500", "550", "600", "650"],
+    "correctAnswer": 2,
+    "solution": "विक्रय मूल्य = 800 - (800 का 25%) = 800 - 200 = 600 रुपये"
+  },
+  {
+    "id": 39,
+    "exam": "UPSC",
+    "type": "Mixture-Alligation",
+    "difficulty": "Hard",
+    "question": "एक समाधान में 80% पानी और 20% नमक है। यदि समाधान की कुल मात्रा 500 ml है, तो नमक की मात्रा क्या है?",
+    "options": ["80 ml", "90 ml", "100 ml", "110 ml"],
+    "correctAnswer": 2,
+    "solution": "नमक की मात्रा = 500 का 20% = (500 × 20) / 100 = 100 ml"
+  },
+  {
+    "id": 40,
+    "exam": "Railway",
+    "type": "Profit-Loss",
+    "difficulty": "Medium",
+    "question": "एक व्यक्ति ने 400 रुपये में एक वस्तु खरीदी और 25% लाभ पर बेची। बिक्रय मूल्य क्या है?",
+    "options": ["450", "475", "500", "525"],
+    "correctAnswer": 2,
+    "solution": "बिक्रय मूल्य = 400 + (400 का 25%) = 400 + 100 = 500 रुपये"
+  }
+]
